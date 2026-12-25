@@ -2,6 +2,7 @@
 
 :root {
   --sand: #f7ead0;
+  --panel: #fff8e9;
   --ink: #33261a;
   --soft: #6f5b45;
   --line: #e2cda5;
@@ -12,6 +13,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --sand: #2f2a49;
+    --panel: #3b3559;
     --ink: #f6ead9;
     --soft: #bdb2cb;
     --line: #4a4368;
@@ -31,7 +33,7 @@ body {
 }
 
 a { color: var(--link); text-underline-offset: 0.18em; }
-a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
 
 .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.4rem; }
 
@@ -45,10 +47,23 @@ a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-ra
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; padding: 0.4rem 0 0; }
 .brand { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; font-size: 1.1rem; }
 .brand img { width: 40px; height: 40px; border-radius: 22%; box-shadow: 0 2px 6px rgb(0 0 0 / 0.2); }
-.lang { display: flex; margin: 0 -0.55rem; font-size: 0.92rem; font-weight: 600; }
-.lang a, .lang span { padding: 0.55rem; text-decoration: none; color: var(--soft); }
-.lang span { color: var(--ink); text-decoration: underline 2px var(--link); text-underline-offset: 0.45em; }
-.lang a:hover { color: var(--ink); }
+
+/* The languages: one button however many there are. The list scrolls when it grows longer than the screen has room for. */
+
+.lang { position: relative; margin-left: auto; font-size: 0.95rem; font-weight: 600; }
+.lang summary { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1rem 0 0.8rem; border: 1px solid var(--line); border-radius: 22px; cursor: pointer; list-style: none; white-space: nowrap; -webkit-user-select: none; user-select: none; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:focus-visible { border-radius: 22px; }
+.lang summary:hover, .lang[open] summary { background: var(--panel); }
+.lang svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: var(--soft); stroke-width: 1.6; }
+.lang summary::after { content: ""; width: 0.45rem; height: 0.45rem; margin: -0.25rem 0 0 0.15rem; border: solid var(--soft); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.lang[open] summary::after { margin-top: 0.25rem; transform: rotate(225deg); }
+.lang nav { position: absolute; z-index: 1; top: calc(100% + 0.4rem); right: 0; min-width: max(100%, 12rem); max-height: min(21rem, 55vh); overflow-y: auto; overscroll-behavior: contain; padding: 0.35rem; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.2); }
+.lang nav a { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 44px; padding: 0 0.8rem; border-radius: 11px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.lang nav a:hover { background: var(--sand); }
+.lang nav a:focus-visible { outline-offset: -3px; border-radius: 11px; }
+.lang nav a[aria-current] { color: var(--link); }
+.lang nav a[aria-current]::after { content: ""; width: 0.4rem; height: 0.75rem; margin: -0.2rem 0.2rem 0 0; border: solid; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 
 /* Content */
 
