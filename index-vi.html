@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" class="home soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#2f2a49" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Nice Choice: Để Cát Chọn">
 <meta property="og:description" content="Hai người chưa chốt được? Viết cả hai lên cát, mỗi người kéo một sợi chỉ đỏ rồi cùng thả. Cách chơi Nice Choice, và chỗ hỏi khi có gì trục trặc.">
-<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/icon.png">
+<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/card-vi.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://highd-dev.github.io/nice-choice/index-vi.html">
 <link rel="alternate" hreflang="en" href="https://highd-dev.github.io/nice-choice/">
@@ -20,18 +21,21 @@
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<script src="home.js" defer></script>
 <script src="lang.js" defer></script>
 </head>
 <body>
+<div class="first">
 <picture class="sea">
 <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="images/evening-narrow.jpg">
 <source media="(prefers-color-scheme: dark)" srcset="images/evening.jpg">
 <source media="(max-width: 700px)" srcset="images/day-narrow.jpg">
 <img src="images/day.jpg" alt="" width="2000" height="566">
 </picture>
-<div class="wrap">
+<div class="wide">
 <header class="top">
-<div class="brand"><img src="images/icon.png" alt="" width="40" height="40">Nice Choice</div>
+<div class="brand"><img src="images/icon.png" alt="" width="34" height="34">Nice Choice</div>
 <details class="lang">
 <summary><svg role="img" aria-label="Ngôn ngữ" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>Tiếng Việt</summary>
 <nav aria-label="Ngôn ngữ">
@@ -42,69 +46,80 @@
 </nav>
 </details>
 </header>
-<main>
+<div class="start">
+<div>
 <h1><span>Mỗi người một ý,</span> <span>sóng giữ một</span></h1>
-<p class="lead">Xem thêm một tập hay đi ngủ? Tối nay ăn gì? Cứ viết hết lên cát, mỗi người kéo một sợi chỉ đỏ, rồi cùng thả.</p>
-<p class="date">Dành cho iPhone và iPad, từ iOS 26 và iPadOS 26 trở lên. <a href="#support">Hỗ trợ</a></p>
+<div class="say"><p>Xem thêm một tập hay đi ngủ? Viết cả hai lên cát, mỗi người kéo một sợi chỉ đỏ, rồi cùng thả. Hòn đá chọn một, sóng xoá phần còn lại.</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>Tải trên App Store</a>
+<span class="get wait">Sắp có trên App Store</span>
+<a href="#how">Xem cách chơi</a>
+</div>
+<p class="runs">Dành cho iPhone và iPad, từ iOS 26 và iPadOS 26 trở lên.</p>
+</div>
+<div class="film" data-films="films/vi-1.mp4 films/vi-2.mp4" data-pause="Tạm dừng" data-play="Xem phim" data-again="Thả lại">
+<div class="phone"><div class="glass"><img src="images/film-vi.jpg" alt="Một lượt chơi Nice Choice trên iPhone: hai lựa chọn viết trên cát, hòn đá buộc chỉ đỏ đung đưa giữa hai chữ" width="640" height="1392"><video muted playsinline preload="none" aria-hidden="true"></video></div></div>
+<button type="button" hidden><svg class="pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg><svg class="play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3.500v17l14.5-8.500z"/></svg><svg class="again" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.900M4 4v4.500h4.5"/></svg><span></span></button>
+</div>
+</div>
+</div>
+</div>
 
+<main>
+<section class="wide how" id="how">
+<h2>Một lượt chơi</h2>
 <ol class="steps">
-<li><img src="images/write-vi.jpg" alt="Hai chữ “xem” và “ngủ” viết trên cát, phía trên là hòn đá buộc chỉ đỏ" width="640" height="1168"><div><h2>Viết</h2><p>Mỗi người viết điều mình muốn bằng ngón tay. Bãi cát đủ chỗ cho bốn lựa chọn.</p></div></li>
-<li><img src="images/swing-vi.jpg" alt="Hòn đá đung đưa trên hai sợi chỉ đỏ, vẽ những đường cong lên cát quanh hai chữ" width="640" height="1168"><div><h2>Kéo rồi thả</h2><p>Mỗi người móc tay vào một vòng chỉ, kéo ra, rồi cùng buông. Hòn đá đung đưa trên mặt cát.</p></div></li>
-<li><img src="images/stays-vi.jpg" alt="Hoàng hôn trên bãi, chỉ còn chữ “xem” sáng lên" width="640" height="1168"><div><h2>Một chữ ở lại</h2><p>Đá dừng bên chữ nào thì nước tràn vào chữ ấy. Sóng xoá những chữ kia, rồi trời ngả hoàng hôn.</p></div></li>
+<li><img src="images/write-vi.jpg" alt="Hai chữ “xem” và “ngủ” viết trên cát, phía trên là hòn đá buộc chỉ đỏ" width="640" height="1168" loading="lazy"><div><h3>Viết</h3><p>Mỗi người viết điều mình muốn bằng ngón tay. Bãi cát đủ chỗ cho bốn lựa chọn.</p></div></li>
+<li><img src="images/swing-vi.jpg" alt="Hòn đá đung đưa trên hai sợi chỉ đỏ, vẽ những đường cong lên cát quanh hai chữ" width="640" height="1168" loading="lazy"><div><h3>Kéo rồi thả</h3><p>Mỗi người móc tay vào một vòng chỉ, kéo ra, rồi cùng buông. Hòn đá đung đưa trên mặt cát.</p></div></li>
+<li><img src="images/stays-vi.jpg" alt="Hoàng hôn trên bãi, chỉ còn chữ “xem” sáng lên" width="640" height="1168" loading="lazy"><div><h3>Một chữ ở lại</h3><p>Đá dừng bên chữ nào thì nước tràn vào chữ ấy. Sóng xoá những chữ kia, rồi trời ngả hoàng hôn.</p></div></li>
 </ol>
+</section>
 
-<h2>Ngồi kiểu nào cũng chơi được</h2>
-<ul>
-<li><b>Mỗi người một bên:</b> ngồi đối diện, biển nằm giữa, ai cũng đọc xuôi phía của mình.</li>
-<li><b>Mỗi người một máy:</b> hai máy ở gần nhau thành một bãi biển. Không cần internet, không cần tài khoản.</li>
-<li>Có một mình? Cầm thẳng hòn đá mà kéo.</li>
-<li>Những gì đã chọn được giữ lại đúng nét tay của hai bạn, lúc nào cũng xem lại được.</li>
-</ul>
+<section class="wide beside" id="phones">
+<div class="pair" role="img" aria-label="Hai chiếc iPhone quay về phía nhau, biển chạy liền từ máy này sang máy kia, nước đang tràn vào chữ được chọn">
+<div class="phone there"><div class="glass"><img src="images/there-vi.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+<div class="phone here"><div class="glass"><img src="images/here-vi.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+</div>
+<div class="say"><h2>Mỗi người một máy</h2><p>Ngồi đối diện nhau, hai chiếc iPhone thành hai bờ của một biển. Cả hai cùng kéo thì đá mới bay, và chữ được chọn trôi sang máy bên kia.</p><p class="more">Không cần internet, không cần tài khoản. Một iPhone với một iPad cũng chơi được.</p></div>
+</section>
 
-<section class="support" id="support">
-<h2>Hỗ trợ Nice Choice</h2>
-<p>Có gì trục trặc, hay bạn có ý hay? Viết cho <a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a>. Bạn kể giúp máy đang dùng là iPhone hay iPad đời nào, bản iOS mấy, và chuyện gì đã xảy ra.</p>
-<div class="faq">
-<details>
-<summary>Làm sao để chơi lượt mới?</summary>
-<p>Cứ viết tiếp, sóng sẽ tự dọn bãi. Muốn tự dọn thì đặt ngón tay lên mặt nước ở phía trên rồi kéo xuống, hoặc lắc máy. Muốn chọn lại với những chữ cũ thì kéo chỉ thêm lần nữa.</p>
-</details>
-<details>
-<summary>Đá đung đưa mà không chọn</summary>
-<p>Trên cát phải có ít nhất hai lựa chọn. App không đọc được chữ viết tay, chỉ đoán những nét nào đi với nhau theo chỗ viết và lúc viết. Nếu hai lựa chọn bị tính thành một, bạn viết chúng cách xa nhau hơn nhé.</p>
-</details>
-<details>
-<summary>Đá chọn có công bằng không?</summary>
-<p>Có. Ngay lúc hai bạn thả tay, app chỉnh cho các lựa chọn có cơ hội như nhau. Chữ nằm ở đâu, ai viết, kéo mạnh hay nhẹ đều không quan trọng, và nghiêng máy cũng không lái được đá lúc nó đang chọn.</p>
-</details>
-<details>
-<summary>Có cách nào nhanh hơn không?</summary>
-<p>Kéo nhẹ thì chừng năm giây là đá dừng, kéo mạnh thì chừng mười hai giây. Sốt ruột thì chạm vào đâu cũng được lúc đá đang bay, nó sẽ chọn ngay.</p>
-</details>
-<details>
-<summary>Cài đặt và những lần đã chọn nằm ở đâu?</summary>
-<p><img class="finds" src="images/finds.jpg" alt="Vỏ ốc, viên sỏi và mảnh thuỷ tinh biển nằm trên cát" width="440" height="330" loading="lazy">Chạm vào vỏ ốc, viên sỏi và mảnh thuỷ tinh ở góc dưới bên trái bãi cát để đi lên phía trên. Ở đó, vỏ ốc bật tắt âm thanh, viên sỏi bật tắt rung, mảnh thuỷ tinh chỉ lại cách chơi. Bên dưới là những lần đã chọn.</p><p>Lần đầu mở app thì chờ vài giây chúng mới hiện ra. Khi chơi <b>Mỗi người một bên</b>, chúng nằm ở một đầu của biển.</p>
-</details>
-<details>
-<summary>Không có tiếng, hoặc máy không rung</summary>
-<p>Tiếng của app theo chế độ im lặng của máy, nên bạn xem chỗ đó trước. Sau đó đi lên phía trên bãi, xem <b>Âm thanh</b> và <b>Rung</b> đã bật chưa. iPad thì không rung.</p>
-</details>
-<details>
-<summary>Hai máy không tìm thấy nhau</summary>
-<ul><li>Mở Nice Choice trên cả hai máy, và máy nào cũng chọn <b>Mỗi người một máy</b>.</li><li>Bật Wi-Fi trên cả hai máy. Không cần chung một mạng, cũng không cần internet.</li><li>Cho phép mạng cục bộ trong Cài đặt › Quyền riêng tư &amp; Bảo mật › Mạng cục bộ › Nice Choice.</li><li>Ngồi đối diện nhau, rồi cùng giữ vòng đỏ một lúc. Bàn đông người thì từng đôi một nhé.</li><li>Nếu NameDrop hiện lên, để hai máy cách nhau chừng một gang tay.</li></ul>
-</details>
-<details>
-<summary>Xoá một lần đã chọn thế nào?</summary>
-<p>Ở phía trên bãi, chạm vào lần ấy rồi chạm <b>Xoá</b>. Trong bảy giây bạn còn <b>Lấy lại</b> được. <b>Xoá hết</b> ở cuối trang thì không lấy lại được.</p>
-</details>
-<details>
-<summary>Đổi máy thì những lần đã chọn có theo sang không?</summary>
-<p>Có, nếu bạn cài máy mới từ bản sao lưu của máy cũ. Ngoài bản sao lưu ấy ra thì không còn bản nào khác, nên xoá app là mất luôn những lần đã chọn.</p>
-</details>
+<picture class="fall">
+<source media="(max-width: 700px)" srcset="images/dusk-vi.jpg" width="771" height="1560">
+<img src="images/dusk-wide-vi.jpg" alt="Hoàng hôn trên bãi, chỉ còn một chữ ở lại và sáng lên" width="2000" height="1000" loading="lazy">
+</picture>
+
+<div class="dusk">
+<section class="wide beside turned" id="shores">
+<div class="phone duo"><div class="glass"><img src="images/shores-vi.jpg" alt="iPhone Duo mở ra lúc hoàng hôn: chữ “kem” sáng ở cả hai bờ, bờ nào cũng đọc xuôi" width="985" height="1400" loading="lazy"></div></div>
+<div class="say"><h2>Mỗi người một bên</h2><p>Chung một máy mà không ai phải đọc ngược. Biển nằm giữa, mỗi người viết trên bờ của mình. Chữ được chọn trôi qua biển, rồi quay lại cho người bên kia đọc.</p><p class="more">Hợp nhất là iPhone Duo mở ra, hoặc iPad đặt trên bàn.</p></div>
+</section>
+
+<section class="wide beside" id="past">
+<div class="phone"><div class="glass"><img src="images/past-vi.jpg" alt="Những lần đã chọn trên nền cát tím, chữ được chọn thì sáng, những chữ kia thì tối" width="640" height="1392" loading="lazy"></div></div>
+<div class="say"><h2>Giữ lại đúng nét tay của hai bạn</h2><p>Tối hôm ấy ăn gì, cuối tuần rồi đi đâu, cứ đi lên phía trên bãi là thấy lại, đúng nét chữ lúc viết. Chạm vào một lần, ánh sáng sẽ viết lại nó từng nét một.</p></div>
+</section>
+
+<section class="wide facts">
+<div><h3>Không thiên vị ai</h3><p>Ngay lúc hai bạn thả tay, app chỉnh cho mọi lựa chọn có cơ hội như nhau. Viết ở đâu, kéo mạnh hay nhẹ cũng vậy.</p></div>
+<div><h3>Nghiêng thử, lắc thử</h3><p>Nghiêng máy thì nước chảy theo, lắc máy thì sóng tới dọn bãi. Có tiếng sóng, và máy rung khẽ khi đá chạm cát.</p></div>
+<div><h3>Chuyện của riêng hai bạn</h3><p>Không tài khoản, không quảng cáo, không thống kê. Nice Choice không thu thập gì cả. <a href="privacy-vi.html">Quyền riêng tư</a></p></div>
+</section>
+
+<section class="wide last">
+<img src="images/icon.png" alt="" width="88" height="88" loading="lazy">
+<h2>Tối nay ăn gì?</h2>
+<div class="say"><p>Để hòn đá chọn nhé.</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>Tải trên App Store</a>
+<span class="get wait">Sắp có trên App Store</span>
 </div>
 </section>
-</main>
-<footer class="foot"><span>© 2026 Nice Choice</span><a href="privacy-vi.html">Quyền riêng tư</a></footer>
+
+<section class="wide" id="support">
+<div class="help"><h2>Cần giúp?</h2><p><a href="support-vi.html">Xem những câu hay hỏi</a>, hoặc viết cho <a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a>.</p></div>
+</section>
 </div>
+</main>
+<div class="dusk"><div class="wide"><footer class="foot"><span>© 2026 Nice Choice</span><a href="support-vi.html">Hỗ trợ</a><a href="privacy-vi.html">Quyền riêng tư</a></footer></div></div>
 </body>
 </html>

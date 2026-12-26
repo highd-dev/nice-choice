@@ -86,7 +86,6 @@ li::marker { color: var(--link); }
 .steps { display: grid; gap: 1.6rem; margin: 2.4rem 0 0; padding: 0; list-style: none; }
 .steps li { display: grid; grid-template-columns: 42% 1fr; align-items: center; gap: 1.2rem; margin: 0; }
 .steps img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 6px 20px rgb(0 0 0 / 0.18); }
-.steps h2 { margin: 0; }
 .steps p { margin: 0.4rem 0 0; }
 @media (min-width: 640px) {
   .steps { grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
@@ -95,8 +94,7 @@ li::marker { color: var(--link); }
 
 /* Support */
 
-.support { margin-top: 3.2rem; border-top: 1px solid var(--line); }
-.support > h2 { margin-top: 2.2rem; font-size: 1.7rem; }
+.support > h1 + p { margin-top: 1.2rem; font-size: 1.1rem; }
 .support a { overflow-wrap: anywhere; }
 .faq { margin-top: 1.6rem; border-bottom: 1px solid var(--line); }
 .faq details { border-top: 1px solid var(--line); }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="home soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#2f2a49" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Nice Choice: Decide for Us">
 <meta property="og:description" content="Can’t agree? Write both choices in the sand, pull a red thread each and let go together. How to play Nice Choice, and help when something doesn’t work.">
-<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/icon.png">
+<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/card-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://highd-dev.github.io/nice-choice/">
 <link rel="alternate" hreflang="en" href="https://highd-dev.github.io/nice-choice/">
@@ -20,18 +21,21 @@
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<script src="home.js" defer></script>
 <script src="lang.js" defer></script>
 </head>
 <body>
+<div class="first">
 <picture class="sea">
 <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="images/evening-narrow.jpg">
 <source media="(prefers-color-scheme: dark)" srcset="images/evening.jpg">
 <source media="(max-width: 700px)" srcset="images/day-narrow.jpg">
 <img src="images/day.jpg" alt="" width="2000" height="566">
 </picture>
-<div class="wrap">
+<div class="wide">
 <header class="top">
-<div class="brand"><img src="images/icon.png" alt="" width="40" height="40">Nice Choice</div>
+<div class="brand"><img src="images/icon.png" alt="" width="34" height="34">Nice Choice</div>
 <details class="lang">
 <summary><svg role="img" aria-label="Language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>English</summary>
 <nav aria-label="Language">
@@ -42,69 +46,80 @@
 </nav>
 </details>
 </header>
-<main>
+<div class="start">
+<div>
 <h1><span>Write two.</span> <span>The sea picks one.</span></h1>
-<p class="lead">A hike or a nap? What’s for dinner? Write it all in the sand, take a red thread each, and let go together.</p>
-<p class="date">For iPhone and iPad, with iOS 26 or iPadOS 26 and later. <a href="#support">Support</a></p>
+<div class="say"><p>A hike or a nap? Write both in the sand, take a red thread each, and let go together. The stone picks one, and a wave clears the rest.</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>Download on the App Store</a>
+<span class="get wait">Coming soon to the App Store</span>
+<a href="#how">See how it works</a>
+</div>
+<p class="runs">For iPhone and iPad, with iOS 26 or iPadOS 26 and later.</p>
+</div>
+<div class="film" data-films="films/en-1.mp4 films/en-2.mp4" data-pause="Pause" data-play="Play" data-again="Let go again">
+<div class="phone"><div class="glass"><img src="images/film-en.jpg" alt="A round of Nice Choice on an iPhone: two choices in the sand, and a stone that swings between them on red threads" width="640" height="1392"><video muted playsinline preload="none" aria-hidden="true"></video></div></div>
+<button type="button" hidden><svg class="pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg><svg class="play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3.500v17l14.5-8.500z"/></svg><svg class="again" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.900M4 4v4.500h4.5"/></svg><span></span></button>
+</div>
+</div>
+</div>
+</div>
 
+<main>
+<section class="wide how" id="how">
+<h2>How a round goes</h2>
 <ol class="steps">
-<li><img src="images/write-en.jpg" alt="The words “hike” and “nap” written in wet sand, below a stone on a red thread" width="640" height="1168"><div><h2>Write</h2><p>Each of you writes a choice with a finger. There is room for four.</p></div></li>
-<li><img src="images/swing-en.jpg" alt="The stone swings on two red threads and draws lines in the sand between the words" width="640" height="1168"><div><h2>Pull, and let go</h2><p>Take a loop of the thread each, pull, and let go together. The stone swings over the sand.</p></div></li>
-<li><img src="images/stays-en.jpg" alt="Dusk on the beach: only the word “nap” is left, and it glows" width="640" height="1168"><div><h2>One stays</h2><p>The stone stops beside a choice and water fills it. A wave takes the rest, and the sun goes down.</p></div></li>
+<li><img src="images/write-en.jpg" alt="The words “hike” and “nap” written in wet sand, below a stone on a red thread" width="640" height="1168" loading="lazy"><div><h3>Write</h3><p>Each of you writes a choice with a finger. There is room for four.</p></div></li>
+<li><img src="images/swing-en.jpg" alt="The stone swings on two red threads and draws lines in the sand between the words" width="640" height="1168" loading="lazy"><div><h3>Pull, and let go</h3><p>Take a loop of the thread each, pull, and let go together. The stone swings over the sand.</p></div></li>
+<li><img src="images/stays-en.jpg" alt="Dusk on the beach: only the word “nap” is left, and it glows" width="640" height="1168" loading="lazy"><div><h3>One stays</h3><p>The stone stops beside a choice and water fills it. A wave takes the rest, and the sun goes down.</p></div></li>
 </ol>
+</section>
 
-<h2>However you sit</h2>
-<ul>
-<li><b>One side each:</b> face to face with the sea between you, and each of you reads your own shore the right way up.</li>
-<li><b>One phone each:</b> two devices close to each other become one beach. No internet and no account needed.</li>
-<li>On your own? Pull the stone itself.</li>
-<li>What you decide is kept in your own handwriting, to look at again later.</li>
-</ul>
+<section class="wide beside" id="phones">
+<div class="pair" role="img" aria-label="Two iPhones facing each other. The sea runs from one to the other, and water fills the word that was picked">
+<div class="phone there"><div class="glass"><img src="images/there-en.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+<div class="phone here"><div class="glass"><img src="images/here-en.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+</div>
+<div class="say"><h2>One phone each</h2><p>Sit face to face, and two iPhones become two shores of one sea. The stone only flies when you both pull, and the word it picks drifts across to the other phone.</p><p class="more">No internet and no account. An iPhone and an iPad go together too.</p></div>
+</section>
 
-<section class="support" id="support">
-<h2>Nice Choice support</h2>
-<p>Something doesn’t work, or you have an idea? Write to <a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a>. It helps to know which iPhone or iPad you have, its iOS version, and what happened.</p>
-<div class="faq">
-<details>
-<summary>How do we start over?</summary>
-<p>Just write something new: a wave clears the beach first. To clear it yourself, put a finger on the water at the top and pull it down, or shake the device. To choose between the same words again, pull the threads once more.</p>
-</details>
-<details>
-<summary>The stone swings, but doesn’t choose</summary>
-<p>It needs at least two choices in the sand. The app can’t read handwriting: it only works out which strokes belong together, from where and when you wrote them. If it took two choices for one, leave more room between them.</p>
-</details>
-<details>
-<summary>Is it fair?</summary>
-<p>Yes. The moment you let go, the app evens out the chances. It makes no difference where a choice stands, who wrote it or how hard you pull, and tilting the device doesn’t steer the stone while it is choosing.</p>
-</details>
-<details>
-<summary>Can it go faster?</summary>
-<p>Pull gently and the stone settles after about five seconds. After a hard pull it takes about twelve. If you can’t wait, tap anywhere while it swings, and it decides.</p>
-</details>
-<details>
-<summary>Where are the settings and our past choices?</summary>
-<p><img class="finds" src="images/finds.jpg" alt="A shell, a pebble and a piece of sea glass on the sand" width="440" height="330" loading="lazy">Tap the shell, the pebble and the sea glass in the lower left corner of the beach. They take you further up: there the shell turns the sound on and off, the pebble the vibration, and the sea glass shows how to play. Below them are your past choices.</p><p>When you open the app for the very first time, they appear after a few seconds. With <b>One side each</b> they lie at one end of the sea.</p>
-</details>
-<details>
-<summary>There is no sound, or no vibration</summary>
-<p>The sound follows your device’s silent mode, so look there first. Then go further up the beach and check <b>Sound</b> and <b>Vibration</b>. An iPad doesn’t vibrate.</p>
-</details>
-<details>
-<summary>Our two phones don’t find each other</summary>
-<ul><li>Open Nice Choice on both, and choose <b>One phone each</b> on both.</li><li>Turn on Wi-Fi on both. They don’t have to be on the same network, and you don’t need the internet.</li><li>Allow the local network in Settings › Privacy &amp; Security › Local Network › Nice Choice.</li><li>Sit face to face, and hold your loops at the same time. If there are more of you at the table, go two at a time.</li><li>If NameDrop opens, move the phones about a hand’s width apart.</li></ul>
-</details>
-<details>
-<summary>How do I erase a choice?</summary>
-<p>Tap it further up the beach, then <b>Erase</b>. For seven seconds you can still <b>Undo</b>. <b>Erase all</b>, at the end of the page, can’t be undone.</p>
-</details>
-<details>
-<summary>Do past choices move to a new device?</summary>
-<p>Yes, if you set it up from a backup of the old one. There is no other copy: whoever deletes the app also deletes the choices.</p>
-</details>
+<picture class="fall">
+<source media="(max-width: 700px)" srcset="images/dusk-en.jpg" width="771" height="1560">
+<img src="images/dusk-wide-en.jpg" alt="Evening on the beach. Only one word is left, and it glows" width="2000" height="1000" loading="lazy">
+</picture>
+
+<div class="dusk">
+<section class="wide beside turned" id="shores">
+<div class="phone duo"><div class="glass"><img src="images/shores-en.jpg" alt="An open iPhone Duo in the evening: the word “tea” glows on both shores, the right way up for each side" width="985" height="1400" loading="lazy"></div></div>
+<div class="say"><h2>One side each</h2><p>Share one screen, and nobody has to read upside down. The sea runs through the middle, and each of you writes on your own shore. The word that stays floats across and turns to face the other side.</p><p class="more">Just right for an open iPhone Duo, or an iPad on the table.</p></div>
+</section>
+
+<section class="wide beside" id="past">
+<div class="phone"><div class="glass"><img src="images/past-en.jpg" alt="Past choices on violet sand. The words that were picked glow, the others are dark" width="640" height="1392" loading="lazy"></div></div>
+<div class="say"><h2>Kept the way you wrote it</h2><p>What was for dinner, where you went that weekend: go further up the beach and it’s all there, in your own handwriting. Tap a choice, and light writes it again, stroke by stroke.</p></div>
+</section>
+
+<section class="wide facts">
+<div><h3>It takes nobody’s side</h3><p>The moment you let go, the app evens out the chances. It makes no difference where you write or how hard you pull.</p></div>
+<div><h3>Tilt it, shake it</h3><p>Tilt your phone and the water runs. Shake it and a wave clears the beach. You hear the sea, and feel the stone touch the sand.</p></div>
+<div><h3>Just between you two</h3><p>No account, no ads, no analytics. Nice Choice collects nothing. <a href="privacy.html">Privacy Policy</a></p></div>
+</section>
+
+<section class="wide last">
+<img src="images/icon.png" alt="" width="88" height="88" loading="lazy">
+<h2>What’s for dinner?</h2>
+<div class="say"><p>Let the stone decide.</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>Download on the App Store</a>
+<span class="get wait">Coming soon to the App Store</span>
 </div>
 </section>
-</main>
-<footer class="foot"><span>© 2026 Nice Choice</span><a href="privacy.html">Privacy Policy</a></footer>
+
+<section class="wide" id="support">
+<div class="help"><h2>Need help?</h2><p><a href="support.html">See common questions</a>, or write to <a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a>.</p></div>
+</section>
 </div>
+</main>
+<div class="dusk"><div class="wide"><footer class="foot"><span>© 2026 Nice Choice</span><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></footer></div></div>
 </body>
 </html>

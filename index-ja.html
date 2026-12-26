@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" class="home soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#2f2a49" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Nice Choice: どっちにする?">
 <meta property="og:description" content="ふたりで決められないときは、砂に書いて、赤いひもを1本ずつ引いて、同時に放すだけ。Nice Choiceの遊び方と、困ったときのサポートです。">
-<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/icon.png">
+<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/card-ja.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://highd-dev.github.io/nice-choice/index-ja.html">
 <link rel="alternate" hreflang="en" href="https://highd-dev.github.io/nice-choice/">
@@ -20,18 +21,21 @@
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<script src="home.js" defer></script>
 <script src="lang.js" defer></script>
 </head>
 <body>
+<div class="first">
 <picture class="sea">
 <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="images/evening-narrow.jpg">
 <source media="(prefers-color-scheme: dark)" srcset="images/evening.jpg">
 <source media="(max-width: 700px)" srcset="images/day-narrow.jpg">
 <img src="images/day.jpg" alt="" width="2000" height="566">
 </picture>
-<div class="wrap">
+<div class="wide">
 <header class="top">
-<div class="brand"><img src="images/icon.png" alt="" width="40" height="40">Nice Choice</div>
+<div class="brand"><img src="images/icon.png" alt="" width="34" height="34">Nice Choice</div>
 <details class="lang">
 <summary><svg role="img" aria-label="言語" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>日本語</summary>
 <nav aria-label="言語">
@@ -42,69 +46,80 @@
 </nav>
 </details>
 </header>
-<main>
+<div class="start">
+<div>
 <h1><span>ふたりで書いて、</span><span>石に決めてもらおう</span></h1>
-<p class="lead">もう1話見る？それとも、もう寝る？迷っていることを砂に書いて、赤いひもを1人1本ずつ引いたら、「せーの」で放してください。</p>
-<p class="date">iOS 26、iPadOS 26以降のiPhoneとiPadに対応しています。 <a href="#support">サポート</a></p>
+<div class="say"><p>もう1話見る？それとも、もう寝る？どちらも砂に書いて、赤いひもを1人1本ずつ引いたら、「せーの」で放してください。石がひとつを選び、ほかの言葉は波が消します。</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>App Storeでダウンロード</a>
+<span class="get wait">App Storeで近日公開</span>
+<a href="#how">遊び方を見る</a>
+</div>
+<p class="runs">iOS 26、iPadOS 26以降のiPhoneとiPadに対応しています。</p>
+</div>
+<div class="film" data-films="films/ja-1.mp4 films/ja-2.mp4" data-pause="一時停止" data-play="再生" data-again="もう一度放す">
+<div class="phone"><div class="glass"><img src="images/film-ja.jpg" alt="iPhoneで遊ぶNice Choice。砂に書いた2つの言葉のあいだで、赤いひもの先の石が揺れている" width="640" height="1392"><video muted playsinline preload="none" aria-hidden="true"></video></div></div>
+<button type="button" hidden><svg class="pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg><svg class="play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3.500v17l14.5-8.500z"/></svg><svg class="again" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.900M4 4v4.500h4.5"/></svg><span></span></button>
+</div>
+</div>
+</div>
+</div>
 
+<main>
+<section class="wide how" id="how">
+<h2>遊び方</h2>
 <ol class="steps">
-<li><img src="images/write-ja.jpg" alt="砂に書かれた「見る」と「ねる」。その上に、赤いひもを結んだ石がある" width="640" height="1168"><div><h2>書く</h2><p>それぞれが選びたいものを、指で砂に書きます。全部で4つまで書けます。</p></div></li>
-<li><img src="images/swing-ja.jpg" alt="2本の赤いひもの先で石が揺れて、砂に線を描いている" width="640" height="1168"><div><h2>引いて、放す</h2><p>赤いひものわっかを1人1つずつ引いて、「せーの」で放します。石が砂の上で揺れます。</p></div></li>
-<li><img src="images/stays-ja.jpg" alt="夕暮れの砂浜で、「見る」だけが光っている" width="640" height="1168"><div><h2>石が選ぶ</h2><p>石が止まると、そばの言葉に水が満ちます。ほかの言葉は波が消して、日が暮れていきます。</p></div></li>
+<li><img src="images/write-ja.jpg" alt="砂に書かれた「見る」と「ねる」。その上に、赤いひもを結んだ石がある" width="640" height="1168" loading="lazy"><div><h3>書く</h3><p>それぞれが選びたいものを、指で砂に書きます。全部で4つまで書けます。</p></div></li>
+<li><img src="images/swing-ja.jpg" alt="2本の赤いひもの先で石が揺れて、砂に線を描いている" width="640" height="1168" loading="lazy"><div><h3>引いて、放す</h3><p>赤いひものわっかを1人1つずつ引いて、「せーの」で放します。石が砂の上で揺れます。</p></div></li>
+<li><img src="images/stays-ja.jpg" alt="夕暮れの砂浜で、「見る」だけが光っている" width="640" height="1168" loading="lazy"><div><h3>石が選ぶ</h3><p>石が止まると、そばの言葉に水が満ちます。ほかの言葉は波が消して、日が暮れていきます。</p></div></li>
 </ol>
+</section>
 
-<h2>座り方はいろいろ</h2>
-<ul>
-<li><b>画面を半分ずつ：</b>海をはさんで向かい合います。どちらの人からも、自分の側が正しい向きで読めます。</li>
-<li><b>1人1台：</b>近くにある2台が、ひとつの砂浜になります。インターネットもアカウントも要りません。</li>
-<li>ひとりのときは、石をそのまま引いて放してください。</li>
-<li>決まったことは手書きの文字のまま残り、あとで見返せます。</li>
-</ul>
+<section class="wide beside" id="phones">
+<div class="pair" role="img" aria-label="向かい合った2台のiPhone。海がつながっていて、選ばれた言葉に水が満ちていく">
+<div class="phone there"><div class="glass"><img src="images/there-ja.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+<div class="phone here"><div class="glass"><img src="images/here-ja.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+</div>
+<div class="say"><h2>1人1台</h2><p>向かい合って座ると、2台のiPhoneが、ひとつの海をはさんだ2つの砂浜になります。石が動きだすのは、ふたりで引いたときだけ。選ばれた言葉は、海を渡って相手の画面に届きます。</p><p class="more">インターネットもアカウントも要りません。iPhoneとiPadの組み合わせでも遊べます。</p></div>
+</section>
 
-<section class="support" id="support">
-<h2>Nice Choiceのサポート</h2>
-<p>うまく動かないときや、ご要望があるときは、<a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a> までお送りください。お使いのiPhoneまたはiPadの機種、iOSのバージョン、起きたことを書いていただけると助かります。</p>
-<div class="faq">
-<details>
-<summary>次のことを決めるには？</summary>
-<p>そのまま新しく書いてください。先に波が来て、砂浜がきれいになります。自分で消したいときは、画面の上のほうにある水に指を置いて下へ引くか、端末を振ってください。同じ言葉でもう一度選ぶときは、もう一度ひもを引きます。</p>
-</details>
-<details>
-<summary>石が揺れるだけで、選んでくれません</summary>
-<p>砂の上に、選ぶものが2つ以上必要です。アプリは手書きの文字を読み取れません。書いた場所とタイミングから、どの線がひとまとまりかを判断しています。2つが1つと見なされたときは、もう少し間をあけて書いてみてください。</p>
-</details>
-<details>
-<summary>公平に選んでいますか？</summary>
-<p>はい。指を離した瞬間に、どれも同じくらい選ばれやすくなるように調整しています。書いた場所も、書いた人も、引く強さも関係ありません。選んでいるあいだに端末を傾けても、石を操ることはできません。</p>
-</details>
-<details>
-<summary>もっと早く決められますか？</summary>
-<p>そっと引けば5秒ほど、強く引くと12秒ほどで石が止まります。待ちきれないときは、揺れているあいだに画面のどこかをタップすると、すぐに決まります。</p>
-</details>
-<details>
-<summary>設定や、これまでに決めたことはどこにありますか？</summary>
-<p><img class="finds" src="images/finds.jpg" alt="砂の上の巻き貝、小石、シーグラス" width="440" height="330" loading="lazy">砂浜の左下にある巻き貝、小石、シーグラスをタップすると、砂浜の上のほうへ移動します。そこでは、巻き貝でサウンド、小石で振動のオンとオフを切り替えられ、シーグラスで遊び方をもう一度見られます。その下に、これまでに決めたことが並びます。</p><p>はじめてアプリを開いたときは、数秒たつと現れます。「画面を半分ずつ」のときは、海の端にあります。</p>
-</details>
-<details>
-<summary>音が出ない、振動しない</summary>
-<p>音は端末の消音モードに従います。まず消音モードを確認してから、砂浜の上のほうにある「サウンド」と「振動」を確認してください。iPadは振動しません。</p>
-</details>
-<details>
-<summary>2台がつながりません</summary>
-<ul><li>両方の端末でNice Choiceを開き、どちらも「1人1台」を選んでください。</li><li>両方のWi-Fiをオンにしてください。同じネットワークでなくてもよく、インターネットも要りません。</li><li>「設定」›「プライバシーとセキュリティ」›「ローカルネットワーク」で、Nice Choiceをオンにしてください。</li><li>向かい合って座り、ふたり同時にわっかを引いたままにしてください。まわりにも遊ぶ人がいるときは、ふたりずつ順番にどうぞ。</li><li>NameDropが開いてしまうときは、2台のあいだを手のひら1つ分ほどあけてください。</li></ul>
-</details>
-<details>
-<summary>決めたことを消すには？</summary>
-<p>砂浜の上のほうで、消したいものをタップしてから「消す」をタップします。7秒以内なら「元に戻す」で戻せます。いちばん下の「すべて消す」は、元に戻せません。</p>
-</details>
-<details>
-<summary>新しい端末に引き継げますか？</summary>
-<p>前の端末のバックアップから新しい端末を設定すれば、引き継げます。ほかに控えはないので、アプリを削除すると、これまでに決めたことも消えます。</p>
-</details>
+<picture class="fall">
+<source media="(max-width: 700px)" srcset="images/dusk-ja.jpg" width="771" height="1560">
+<img src="images/dusk-wide-ja.jpg" alt="夕暮れの砂浜に、ひとつの言葉だけが光っている" width="2000" height="1000" loading="lazy">
+</picture>
+
+<div class="dusk">
+<section class="wide beside turned" id="shores">
+<div class="phone duo"><div class="glass"><img src="images/shores-ja.jpg" alt="夕暮れの、開いたiPhone Duo。両側の砂浜で「そと」が光り、どちらからも正しい向きで読める" width="985" height="1400" loading="lazy"></div></div>
+<div class="say"><h2>画面を半分ずつ</h2><p>1台をはさんで向かい合っても、さかさまに読む人はいません。真ん中が海で、それぞれが自分の側の砂浜に書きます。選ばれた言葉は海を渡り、相手から読める向きになって届きます。</p><p class="more">開いたiPhone Duoや、テーブルに置いたiPadにぴったりです。</p></div>
+</section>
+
+<section class="wide beside" id="past">
+<div class="phone"><div class="glass"><img src="images/past-ja.jpg" alt="紫色の砂に並ぶ、これまでに決めたこと。選ばれた言葉は光り、ほかの言葉は暗い" width="640" height="1392" loading="lazy"></div></div>
+<div class="say"><h2>ふたりの字のまま、残ります</h2><p>あの日の晩ごはんも、週末の行き先も、砂浜の上のほうへ行けば見返せます。ひとつタップすると、書いたときの順番どおりに、光がもう一度書いてくれます。</p></div>
+</section>
+
+<section class="wide facts">
+<div><h3>えこひいきなし</h3><p>指を離した瞬間に、どれも同じくらい選ばれやすくなるように調整します。書く場所も、引く強さも関係ありません。</p></div>
+<div><h3>傾けて、振って</h3><p>端末を傾けると水が流れ、振ると波が来て砂浜がきれいになります。波の音が聞こえ、石が砂に触れると手に伝わります。</p></div>
+<div><h3>ふたりだけのもの</h3><p>アカウントも広告もアクセス解析もありません。Nice Choiceは何も収集しません。<a href="privacy-ja.html">プライバシーポリシー</a></p></div>
+</section>
+
+<section class="wide last">
+<img src="images/icon.png" alt="" width="88" height="88" loading="lazy">
+<h2>晩ごはん、何にする？</h2>
+<div class="say"><p>石に決めてもらおう。</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>App Storeでダウンロード</a>
+<span class="get wait">App Storeで近日公開</span>
 </div>
 </section>
-</main>
-<footer class="foot"><span>© 2026 Nice Choice</span><a href="privacy-ja.html">プライバシーポリシー</a></footer>
+
+<section class="wide" id="support">
+<div class="help"><h2>お困りですか？</h2><p><a href="support-ja.html">よくある質問</a>をご覧いただくか、<a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a> までお送りください。</p></div>
+</section>
 </div>
+</main>
+<div class="dusk"><div class="wide"><footer class="foot"><span>© 2026 Nice Choice</span><a href="support-ja.html">サポート</a><a href="privacy-ja.html">プライバシーポリシー</a></footer></div></div>
 </body>
 </html>

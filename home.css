@@ -1,0 +1,125 @@
+/* The home page. It goes from the sea by day, where a round begins, down to the evening, where it ends. Every picture and film on it is the app itself. styles.css comes first: the colours and the header are from there. */
+
+:root { --on-link: #fff8e9; --body: #17130f; }
+@media (prefers-color-scheme: dark) { :root { --on-link: #2f2a49; } }
+.dusk { --sand: #2f2a49; --panel: #3b3559; --ink: #f6ead9; --soft: #bdb2cb; --line: #4a4368; --link: #ffc58f; --on-link: #2f2a49; background: var(--sand); color: var(--ink); }
+
+body { overflow-x: clip; }
+.wide { max-width: 68rem; margin: 0 auto; padding: 0 1.4rem; }
+.home h2 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3.1rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+.home h2 + p { margin-top: 1.1rem; }
+.home :lang(ja) h2, .home:lang(ja) h2, .home:lang(ko) h2 { letter-spacing: 0; }
+.home:lang(ja) h2 { word-break: auto-phrase; }
+.say { font-size: 1.15rem; line-height: 1.6; text-wrap: pretty; }
+.say p { margin: 1rem 0 0; }
+.say .more { color: var(--soft); font-size: 1rem; }
+
+/* The first screen */
+
+.first { position: relative; }
+.first .sea { position: absolute; inset: 0 0 auto; height: clamp(15rem, 40vw, 31rem); }
+.first .wide { position: relative; }
+.first .top { padding: 1.1rem 0 0; }
+.first .brand, .first .lang summary { background: var(--panel); box-shadow: 0 3px 14px rgb(0 0 0 / 0.16); }
+.first .brand { min-height: 44px; padding: 0 1.1rem 0 0.35rem; border-radius: 22px; font-size: 1rem; }
+.first .brand img { width: 34px; height: 34px; border-radius: 50%; box-shadow: none; }
+.first .lang summary { border-color: transparent; }
+.start { padding-top: 11.5rem; }
+.start h1 { margin: 0; font-size: clamp(2.5rem, 10.5vw, 3.2rem); line-height: 1.06; letter-spacing: -0.03em; }
+.home:lang(ja) h1 { font-size: clamp(1.9rem, 8.4vw, 2.6rem); line-height: 1.2; letter-spacing: 0; }
+.home:lang(ko) h1 { line-height: 1.16; letter-spacing: -0.01em; }
+.start .say { margin-top: 1.2rem; }
+.do { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.5rem; margin-top: 1.8rem; }
+.get { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 56px; padding: 0 1.7rem; border-radius: 28px; background: var(--link); color: var(--on-link); font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+.get svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.get[href]:hover { filter: brightness(1.12); }
+.get:focus-visible { border-radius: 28px; }
+.do a:not(.get) { padding: 0.6rem 0; font-weight: 600; }
+.runs { margin: 1.2rem 0 0; color: var(--soft); font-size: 0.95rem; }
+
+/* Until the app is out (<html class="soon">) the button only says so, for its page on the App Store does not exist yet. */
+.get.wait, .soon .get[href] { display: none; }
+.soon .get.wait { display: inline-flex; }
+.get.wait { border: 2px solid var(--link); background: var(--panel); color: var(--link); }
+
+/* A phone, --w across */
+
+.phone { --w: 17rem; position: relative; width: var(--w); padding: calc(var(--w) * 0.03); border-radius: calc(var(--w) * 0.17); background: var(--body); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14) inset, 0 24px 60px rgb(20 10 0 / 0.34), 0 6px 16px rgb(20 10 0 / 0.2); }
+/* Around a film that plays, Safari draws the shadow twice and leaves a dark square at each corner, unless the shadow is a layer of its own. */
+.film .phone { box-shadow: none; isolation: isolate; }
+.film .phone::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--body); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14) inset, 0 24px 60px rgb(20 10 0 / 0.34), 0 6px 16px rgb(20 10 0 / 0.2); will-change: transform; }
+.glass { position: relative; overflow: hidden; border-radius: calc(var(--w) * 0.14); background: #b98e5e; }
+.glass img, .glass video { display: block; width: 100%; height: auto; }
+.film { margin: 3rem auto 0; width: max-content; }
+.film .glass { aspect-ratio: 1206 / 2622; }
+.film .glass::after { content: ""; position: absolute; top: 2.2%; left: 50%; width: 31%; height: 4.2%; border-radius: 99px; background: #000; transform: translateX(-50%); }
+.film img, .film video { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+.film video { opacity: 0; transition: opacity 0.5s; }
+.film.runs-now video { opacity: 1; }
+.film button { display: flex; align-items: center; gap: 0.55rem; min-height: 44px; margin: 1.2rem auto 0; padding: 0 1.2rem; border: 1px solid var(--line); border-radius: 22px; background: var(--panel); color: var(--ink); font: inherit; font-size: 0.98rem; font-weight: 600; cursor: pointer; }
+.film button[hidden] { display: none; }
+.film button:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+.film button svg { width: 1rem; height: 1rem; fill: currentColor; }
+.film button .again { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.film button svg { display: none; }
+.film[data-now="pause"] .pause, .film[data-now="play"] .play, .film[data-now="again"] .again { display: block; }
+
+/* How a round goes: the list is the one in styles.css */
+
+.how { padding-top: 6rem; }
+.how .steps { margin-top: 2.4rem; }
+.how .steps h3 { margin: 0; font-size: 1.3rem; line-height: 1.3; }
+.how .steps p { font-size: 1.05rem; }
+
+/* A picture and what there is to say about it */
+
+.beside { display: grid; gap: 2.6rem; align-items: center; padding-top: 6rem; }
+.pair { display: grid; justify-items: center; gap: 1.6rem; -webkit-mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent); }
+.pair .phone { --w: 14.5rem; box-shadow: none; }
+.pair .there { border-top-left-radius: 0; border-top-right-radius: 0; padding-top: 0; }
+.pair .there .glass { border-top-left-radius: 0; border-top-right-radius: 0; }
+.pair .here { border-bottom-left-radius: 0; border-bottom-right-radius: 0; padding-bottom: 0; }
+.pair .here .glass { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.duo { --w: 21rem; width: min(100%, var(--w)); margin: 0 auto; padding: 0.6rem; border-radius: 2.2rem; }
+.duo .glass { border-radius: 1.7rem; }
+.beside > .phone { margin: 0 auto; }
+
+/* The evening comes */
+
+.fall { display: block; margin-top: 5rem; background: linear-gradient(var(--sand) 12%, #2f2a49 60%); }
+.fall img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(transparent, #000 16%, #000 80%, transparent); mask-image: linear-gradient(transparent, #000 16%, #000 80%, transparent); }
+
+.facts { display: grid; gap: 2rem; padding-top: 6.5rem; }
+.facts div { border-top: 1px solid var(--line); padding-top: 1.3rem; }
+.facts h3 { margin: 0; font-size: 1.3rem; line-height: 1.3; }
+.facts p { color: var(--soft); }
+
+.last { padding: 8rem 0 7rem; text-align: center; }
+.last img { width: 88px; height: 88px; border-radius: 22%; box-shadow: 0 10px 30px rgb(0 0 0 / 0.4); }
+.last h2 { margin-top: 1.6rem; font-size: clamp(2.4rem, 7.4vw, 4.6rem); }
+.last .do { justify-content: center; }
+.last .say { color: var(--soft); }
+.help { border-top: 1px solid var(--line); padding: 2.2rem 0; }
+.help h2 { font-size: 1.3rem; letter-spacing: 0; }
+.help p { margin: 0.5rem 0 0; }
+.help a { overflow-wrap: anywhere; }
+.home .foot { margin-top: 0; }
+
+@media (min-width: 860px) {
+  .first .wide { min-height: min(56rem, 100svh); }
+  .start { display: grid; grid-template-columns: 1fr auto; gap: 4rem; padding-top: 0; }
+  .start > div:first-child { padding-top: clamp(14rem, 25vw, 21rem); }
+  .start h1 { font-size: clamp(3.2rem, 5.4vw, 4.6rem); }
+  .home:lang(ja) h1 { font-size: clamp(2.4rem, 3.9vw, 3.3rem); }
+  .start .say { max-width: 34rem; font-size: 1.25rem; }
+  .film { margin: 1.5rem 2.5rem 0 0; }
+  .film .phone { --w: 19rem; }
+  .beside { grid-template-columns: 1fr 1fr; gap: 5rem; padding-top: 9rem; }
+  .beside.turned > :first-child { order: 2; }
+  .how { padding-top: 7rem; }
+  .how .steps { gap: 2.4rem; }
+  .how .steps img { border-radius: 28px; }
+  .duo { --w: 27rem; }
+  .beside > .phone:not(.duo) { --w: 19rem; }
+  .facts { grid-template-columns: repeat(3, 1fr); gap: 2.4rem; padding-top: 9rem; }
+}

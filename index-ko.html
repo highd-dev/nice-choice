@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" class="home soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#2f2a49" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Nice Choice: 돌멩이가 골라줘">
 <meta property="og:description" content="둘이서 못 정하겠다면 모래에 적고, 빨간 줄을 하나씩 당겼다가 함께 놓으세요. Nice Choice 놀이 방법과 고객 지원 안내입니다.">
-<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/icon.png">
+<meta property="og:image" content="https://highd-dev.github.io/nice-choice/images/card-ko.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://highd-dev.github.io/nice-choice/index-ko.html">
 <link rel="alternate" hreflang="en" href="https://highd-dev.github.io/nice-choice/">
@@ -20,18 +21,21 @@
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<script src="home.js" defer></script>
 <script src="lang.js" defer></script>
 </head>
 <body>
+<div class="first">
 <picture class="sea">
 <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="images/evening-narrow.jpg">
 <source media="(prefers-color-scheme: dark)" srcset="images/evening.jpg">
 <source media="(max-width: 700px)" srcset="images/day-narrow.jpg">
 <img src="images/day.jpg" alt="" width="2000" height="566">
 </picture>
-<div class="wrap">
+<div class="wide">
 <header class="top">
-<div class="brand"><img src="images/icon.png" alt="" width="40" height="40">Nice Choice</div>
+<div class="brand"><img src="images/icon.png" alt="" width="34" height="34">Nice Choice</div>
 <details class="lang">
 <summary><svg role="img" aria-label="언어" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg>한국어</summary>
 <nav aria-label="언어">
@@ -42,69 +46,80 @@
 </nav>
 </details>
 </header>
-<main>
+<div class="start">
+<div>
 <h1><span>둘이 못 정하겠으면</span> <span>하나씩 적어봐</span></h1>
-<p class="lead">일출을 보러 갈까, 늦잠을 잘까? 고민되는 걸 모래에 적고, 빨간 줄을 하나씩 당겼다가 하나, 둘, 셋 하면 함께 놓으세요.</p>
-<p class="date">iOS 26, iPadOS 26 이상의 iPhone과 iPad에서 쓸 수 있어요. <a href="#support">고객 지원</a></p>
+<div class="say"><p>일출을 보러 갈까, 늦잠을 잘까? 둘 다 모래에 적고, 빨간 줄을 하나씩 당겼다가 하나, 둘, 셋 하면 함께 놓으세요. 돌멩이가 하나를 고르고, 나머지는 파도가 지워요.</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>App Store에서 다운로드</a>
+<span class="get wait">App Store 출시 예정</span>
+<a href="#how">놀이 방법 보기</a>
+</div>
+<p class="runs">iOS 26, iPadOS 26 이상의 iPhone과 iPad에서 쓸 수 있어요.</p>
+</div>
+<div class="film" data-films="films/ko-1.mp4 films/ko-2.mp4" data-pause="일시 정지" data-play="재생" data-again="다시 놓기">
+<div class="phone"><div class="glass"><img src="images/film-ko.jpg" alt="iPhone에서 하는 Nice Choice. 모래에 적은 두 글씨 사이로 빨간 줄에 매달린 돌멩이가 흔들리는 모습" width="640" height="1392"><video muted playsinline preload="none" aria-hidden="true"></video></div></div>
+<button type="button" hidden><svg class="pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg><svg class="play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3.500v17l14.5-8.500z"/></svg><svg class="again" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.900M4 4v4.500h4.5"/></svg><span></span></button>
+</div>
+</div>
+</div>
+</div>
 
+<main>
+<section class="wide how" id="how">
+<h2>놀이 방법</h2>
 <ol class="steps">
-<li><img src="images/write-ko.jpg" alt="모래에 적힌 ‘일출’과 ‘늦잠’, 그 위에 빨간 줄이 달린 돌멩이" width="640" height="1168"><div><h2>적기</h2><p>각자 고르고 싶은 것을 손가락으로 모래에 적어요. 모두 네 개까지 적을 수 있어요.</p></div></li>
-<li><img src="images/swing-ko.jpg" alt="빨간 줄 두 가닥에 매달린 돌멩이가 흔들리며 모래에 선을 그리는 모습" width="640" height="1168"><div><h2>당겼다가 놓기</h2><p>빨간 줄의 고리를 하나씩 당겼다가 동시에 놓으세요. 돌멩이가 모래 위에서 흔들려요.</p></div></li>
-<li><img src="images/stays-ko.jpg" alt="해 질 녘 해변에 ‘일출’만 남아 빛나는 모습" width="640" height="1168"><div><h2>하나만 남아요</h2><p>돌멩이가 멈추면 그 옆의 글씨에 물이 차올라요. 나머지는 파도가 지우고, 해가 저물어요.</p></div></li>
+<li><img src="images/write-ko.jpg" alt="모래에 적힌 ‘일출’과 ‘늦잠’, 그 위에 빨간 줄이 달린 돌멩이" width="640" height="1168" loading="lazy"><div><h3>적기</h3><p>각자 고르고 싶은 것을 손가락으로 모래에 적어요. 모두 네 개까지 적을 수 있어요.</p></div></li>
+<li><img src="images/swing-ko.jpg" alt="빨간 줄 두 가닥에 매달린 돌멩이가 흔들리며 모래에 선을 그리는 모습" width="640" height="1168" loading="lazy"><div><h3>당겼다가 놓기</h3><p>빨간 줄의 고리를 하나씩 당겼다가 동시에 놓으세요. 돌멩이가 모래 위에서 흔들려요.</p></div></li>
+<li><img src="images/stays-ko.jpg" alt="해 질 녘 해변에 ‘일출’만 남아 빛나는 모습" width="640" height="1168" loading="lazy"><div><h3>하나만 남아요</h3><p>돌멩이가 멈추면 그 옆의 글씨에 물이 차올라요. 나머지는 파도가 지우고, 해가 저물어요.</p></div></li>
 </ol>
+</section>
 
-<h2>어떻게 앉아도 좋아요</h2>
-<ul>
-<li><b>화면 나누기:</b> 바다를 사이에 두고 마주 앉아요. 누구나 자기 쪽을 바로 읽을 수 있어요.</li>
-<li><b>각자 폰으로:</b> 가까이 있는 두 기기가 하나의 해변이 돼요. 인터넷도 계정도 필요 없어요.</li>
-<li>혼자라면 돌멩이를 직접 당겼다가 놓으세요.</li>
-<li>고른 것은 손글씨 그대로 남아서 나중에 다시 볼 수 있어요.</li>
-</ul>
+<section class="wide beside" id="phones">
+<div class="pair" role="img" aria-label="마주 놓인 iPhone 두 대. 바다가 이어져 있고, 고른 글씨에 물이 차오르는 모습">
+<div class="phone there"><div class="glass"><img src="images/there-ko.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+<div class="phone here"><div class="glass"><img src="images/here-ko.jpg" alt="" width="620" height="947" loading="lazy"></div></div>
+</div>
+<div class="say"><h2>각자 폰으로</h2><p>마주 앉으면 iPhone 두 대가 하나의 바다를 사이에 둔 두 해변이 돼요. 돌멩이는 둘이 함께 당겨야 움직이고, 고른 글씨는 바다를 건너 상대방 화면에 도착해요.</p><p class="more">인터넷도 계정도 필요 없어요. iPhone과 iPad로도 함께할 수 있어요.</p></div>
+</section>
 
-<section class="support" id="support">
-<h2>Nice Choice 고객 지원</h2>
-<p>잘 안 되는 점이나 바라는 점이 있다면 <a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a>로 보내 주세요. 사용하시는 iPhone이나 iPad 기종, iOS 버전, 어떤 일이 있었는지 함께 적어 주시면 도움이 됩니다.</p>
-<div class="faq">
-<details>
-<summary>다음 것을 정하려면 어떻게 하나요?</summary>
-<p>그냥 새로 적으면 파도가 먼저 와서 모래를 정리해 줘요. 직접 지우려면 화면 위쪽의 물에 손가락을 대고 아래로 끌어내리거나 기기를 흔드세요. 같은 글씨로 다시 고르려면 줄을 한 번 더 당기세요.</p>
-</details>
-<details>
-<summary>돌멩이가 흔들리기만 하고 고르지 않아요</summary>
-<p>모래에 고를 것이 두 개 이상 있어야 해요. 앱은 손글씨를 읽지 못해요. 어디에, 언제 적었는지를 보고 어떤 획이 한 묶음인지 짐작할 뿐이에요. 두 개가 하나로 묶였다면 사이를 더 띄워서 적어 보세요.</p>
-</details>
-<details>
-<summary>공평하게 고르나요?</summary>
-<p>네. 손을 놓는 순간, 모두 비슷한 확률로 뽑히도록 앱이 맞춰요. 어디에 적었는지, 누가 적었는지, 얼마나 세게 당겼는지는 상관없어요. 고르는 동안에는 기기를 기울여도 돌멩이를 움직일 수 없어요.</p>
-</details>
-<details>
-<summary>더 빨리 정할 수 있나요?</summary>
-<p>살살 당기면 5초쯤, 세게 당기면 12초쯤 뒤에 멈춰요. 기다리기 힘들면 돌멩이가 흔들리는 동안 아무 데나 누르세요. 바로 정해져요.</p>
-</details>
-<details>
-<summary>설정과 지금까지 고른 것은 어디에 있나요?</summary>
-<p><img class="finds" src="images/finds.jpg" alt="모래 위의 소라 껍데기, 조약돌, 바다 유리" width="440" height="330" loading="lazy">해변 왼쪽 아래에 있는 소라 껍데기, 조약돌, 바다 유리를 누르면 해변 위쪽으로 올라가요. 거기서 소라 껍데기는 소리를, 조약돌은 진동을 켜고 끄고, 바다 유리는 놀이 방법을 다시 보여 줘요. 그 아래에 지금까지 고른 것이 있어요.</p><p>앱을 처음 열었을 때는 몇 초 뒤에 나타나요. ‘화면 나누기’를 할 때는 바다 한쪽 끝에 있어요.</p>
-</details>
-<details>
-<summary>소리가 안 나거나 진동이 없어요</summary>
-<p>소리는 기기의 무음 모드를 따르니 먼저 확인해 주세요. 그다음 해변 위쪽에서 ‘소리’와 ‘진동’이 켜져 있는지 보세요. iPad는 진동하지 않아요.</p>
-</details>
-<details>
-<summary>두 기기가 서로를 찾지 못해요</summary>
-<ul><li>두 기기에서 모두 Nice Choice를 열고 ‘각자 폰으로’(iPad에서는 ‘각자 기기로’)를 고르세요.</li><li>두 기기 모두 Wi-Fi를 켜세요. 같은 네트워크가 아니어도 되고, 인터넷도 필요 없어요.</li><li>설정 › 개인정보 보호 및 보안 › 로컬 네트워크에서 Nice Choice를 켜세요.</li><li>마주 앉아서 둘이 동시에 고리를 당긴 채로 잡고 있으세요. 여럿이 함께 있다면 둘씩 차례로 하세요.</li><li>NameDrop이 열리면 두 기기를 한 뼘쯤 떼어 놓으세요.</li></ul>
-</details>
-<details>
-<summary>고른 것을 지우려면 어떻게 하나요?</summary>
-<p>해변 위쪽에서 지울 것을 누른 다음 ‘지우기’를 누르세요. 7초 안에는 ‘되돌리기’로 되살릴 수 있어요. 맨 아래의 ‘모두 지우기’는 되돌릴 수 없어요.</p>
-</details>
-<details>
-<summary>새 기기로 옮길 수 있나요?</summary>
-<p>이전 기기의 백업으로 새 기기를 설정하면 그대로 옮겨져요. 다른 사본은 없어서, 앱을 삭제하면 지금까지 고른 것도 함께 지워져요.</p>
-</details>
+<picture class="fall">
+<source media="(max-width: 700px)" srcset="images/dusk-ko.jpg" width="771" height="1560">
+<img src="images/dusk-wide-ko.jpg" alt="해 질 녘 해변에 글씨 하나만 남아 빛나는 모습" width="2000" height="1000" loading="lazy">
+</picture>
+
+<div class="dusk">
+<section class="wide beside turned" id="shores">
+<div class="phone duo"><div class="glass"><img src="images/shores-ko.jpg" alt="해 질 녘의 펼친 iPhone Duo. 양쪽 해변에서 ‘커피’가 빛나고, 어느 쪽에서나 바로 읽히는 모습" width="985" height="1400" loading="lazy"></div></div>
+<div class="say"><h2>화면 나누기</h2><p>한 화면을 같이 봐도 거꾸로 읽는 사람이 없어요. 가운데가 바다이고, 각자 자기 쪽 모래에 적어요. 고른 글씨는 바다를 건너, 상대방이 바로 읽을 수 있게 돌아서 도착해요.</p><p class="more">펼친 iPhone Duo나 테이블 위의 iPad에 잘 어울려요.</p></div>
+</section>
+
+<section class="wide beside" id="past">
+<div class="phone"><div class="glass"><img src="images/past-ko.jpg" alt="보랏빛 모래에 남은 지금까지 고른 것. 고른 글씨는 빛나고 나머지는 어두운 모습" width="640" height="1392" loading="lazy"></div></div>
+<div class="say"><h2>둘의 손글씨 그대로 남아요</h2><p>그날 저녁에 뭘 먹었는지, 주말에 어디에 갔는지, 해변 위쪽으로 올라가면 다시 볼 수 있어요. 하나를 누르면 적었던 순서 그대로 빛이 다시 써 줘요.</p></div>
+</section>
+
+<section class="wide facts">
+<div><h3>누구 편도 들지 않아요</h3><p>손을 놓는 순간, 모두 비슷한 확률로 뽑히도록 앱이 맞춰요. 어디에 적든, 얼마나 세게 당기든 상관없어요.</p></div>
+<div><h3>기울이고, 흔들고</h3><p>기기를 기울이면 물이 흐르고, 흔들면 파도가 와서 모래를 정리해요. 파도 소리가 들리고, 돌멩이가 모래에 닿으면 손끝에 느껴져요.</p></div>
+<div><h3>둘만의 이야기</h3><p>계정도, 광고도, 사용 분석도 없어요. Nice Choice는 아무것도 수집하지 않아요. <a href="privacy-ko.html">개인정보 처리방침</a></p></div>
+</section>
+
+<section class="wide last">
+<img src="images/icon.png" alt="" width="88" height="88" loading="lazy">
+<h2>오늘 저녁 뭐 먹지?</h2>
+<div class="say"><p>돌멩이한테 맡기자!</p></div>
+<div class="do">
+<a class="get" href="https://apps.apple.com/app/id6851230227"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>App Store에서 다운로드</a>
+<span class="get wait">App Store 출시 예정</span>
 </div>
 </section>
-</main>
-<footer class="foot"><span>© 2026 Nice Choice</span><a href="privacy-ko.html">개인정보 처리방침</a></footer>
+
+<section class="wide" id="support">
+<div class="help"><h2>도움이 필요하세요?</h2><p><a href="support-ko.html">자주 묻는 질문</a>을 보거나 <a href="mailto:hightleveldeveloper@gmail.com?subject=Nice%20Choice">hightleveldeveloper@gmail.com</a>로 보내 주세요.</p></div>
+</section>
 </div>
+</main>
+<div class="dusk"><div class="wide"><footer class="foot"><span>© 2026 Nice Choice</span><a href="support-ko.html">고객 지원</a><a href="privacy-ko.html">개인정보 처리방침</a></footer></div></div>
 </body>
 </html>
