@@ -34,13 +34,9 @@ body { overflow-x: clip; }
 .get svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .get[href]:hover { filter: brightness(1.12); }
 .get:focus-visible { border-radius: 28px; }
+@media (max-width: 360px) { .get { padding: 0 1.1rem; font-size: 1rem; } }
 .do a:not(.get) { padding: 0.6rem 0; font-weight: 600; }
 .runs { margin: 1.2rem 0 0; color: var(--soft); font-size: 0.95rem; }
-
-/* Until the app is out (<html class="soon">) the button only says so, for its page on the App Store does not exist yet. */
-.get.wait, .soon .get[href] { display: none; }
-.soon .get.wait { display: inline-flex; }
-.get.wait { border: 2px solid var(--link); background: var(--panel); color: var(--link); }
 
 /* A phone, --w across */
 
@@ -94,7 +90,7 @@ body { overflow-x: clip; }
 .facts h3 { margin: 0; font-size: 1.3rem; line-height: 1.3; }
 .facts p { color: var(--soft); }
 
-.last { padding: 8rem 0 7rem; text-align: center; }
+.last { padding-top: 8rem; padding-bottom: 7rem; text-align: center; }
 .last img { width: 88px; height: 88px; border-radius: 22%; box-shadow: 0 10px 30px rgb(0 0 0 / 0.4); }
 .last h2 { margin-top: 1.6rem; font-size: clamp(2.4rem, 7.4vw, 4.6rem); }
 .last .do { justify-content: center; }

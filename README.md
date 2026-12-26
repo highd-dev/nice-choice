@@ -17,13 +17,9 @@ Support URL cho App Store Connect, điền riêng cho từng ngôn ngữ:
 
 Địa chỉ cũ kết thúc bằng `#support` vẫn dùng được: trang chủ có một phần ngắn ở đó, gồm email và liên kết tới trang hỗ trợ.
 
-## Khi app lên App Store
+## Nút tải
 
-Trang chủ đang ghi “Sắp có trên App Store”. Hôm app lên, xoá chữ ` soon` ở dòng `<html … class="home soon">` của bốn trang `index*.html` là nút tải hiện ra. Nút đã trỏ sẵn tới https://apps.apple.com/app/id6851230227, nhớ bấm thử. Một lệnh cho cả bốn trang:
-
-```sh
-sed -i '' 's/class="home soon"/class="home"/' index*.html
-```
+Mỗi trang chủ có hai nút tải, ở đầu và cuối trang, đều trỏ tới https://apps.apple.com/us/app/nice-choice-decide-for-us/id6851230227. Trước ngày app phát hành thì địa chỉ này báo không tìm thấy; hôm app lên, nhớ bấm thử.
 
 ## Sửa trang
 
