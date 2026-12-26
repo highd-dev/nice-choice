@@ -45,7 +45,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline
 /* Header */
 
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; padding: 0.4rem 0 0; }
-.brand { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; font-size: 1.1rem; }
+.brand { display: flex; align-items: center; gap: 0.7rem; font-weight: 700; font-size: 1.1rem; color: inherit; text-decoration: none; }
 .brand img { width: 40px; height: 40px; border-radius: 22%; box-shadow: 0 2px 6px rgb(0 0 0 / 0.2); }
 
 /* The languages: one button however many there are. The list scrolls when it grows longer than the screen has room for. */
@@ -68,6 +68,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline
 /* Content */
 
 h1 { margin: 2.4rem 0 0; font-size: clamp(2.1rem, 8vw, 3rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+h1 span { display: inline-block; }
 .lead { margin: 1rem 0 0; font-size: 1.25rem; line-height: 1.5; font-weight: 600; text-wrap: pretty; }
 .date { margin: 0.9rem 0 0; color: var(--soft); font-size: 0.95rem; }
 h2 { margin: 2.6rem 0 0.5rem; font-size: 1.25rem; line-height: 1.3; }
@@ -80,6 +81,33 @@ li::marker { color: var(--link); }
 :lang(ja) { line-break: strict; }
 :lang(ja) h1, :lang(ja) .lead { word-break: auto-phrase; }
 
+/* A round of the game: beside each picture its words on a phone, below it where there is room for three. */
+
+.steps { display: grid; gap: 1.6rem; margin: 2.4rem 0 0; padding: 0; list-style: none; }
+.steps li { display: grid; grid-template-columns: 42% 1fr; align-items: center; gap: 1.2rem; margin: 0; }
+.steps img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 6px 20px rgb(0 0 0 / 0.18); }
+.steps h2 { margin: 0; }
+.steps p { margin: 0.4rem 0 0; }
+@media (min-width: 640px) {
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+  .steps li { grid-template-columns: 1fr; align-content: start; gap: 1rem; }
+}
+
+/* Support */
+
+.support { margin-top: 3.2rem; border-top: 1px solid var(--line); }
+.support > h2 { margin-top: 2.2rem; font-size: 1.7rem; }
+.support a { overflow-wrap: anywhere; }
+.faq { margin-top: 1.6rem; border-bottom: 1px solid var(--line); }
+.faq details { border-top: 1px solid var(--line); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; padding: 0.7rem 0; font-weight: 600; line-height: 1.4; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; flex: none; width: 0.5rem; height: 0.5rem; margin: -0.3rem 0.3rem 0 0; border: solid var(--link); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.faq details[open] summary::after { margin-top: 0.3rem; transform: rotate(225deg); }
+.faq details > :last-child { margin-bottom: 1.3rem; }
+.faq p, .faq ul { margin-top: 0; }
+.finds { float: right; width: 38%; max-width: 11rem; height: auto; margin: 0.3rem 0 0.6rem 1rem; border-radius: 14px; }
+
 /* Footer */
 
-.foot { margin-top: 3.5rem; border-top: 1px solid var(--line); padding: 1.4rem 0 3rem; color: var(--soft); font-size: 0.92rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1.2rem; margin-top: 3.5rem; border-top: 1px solid var(--line); padding: 1.4rem 0 3rem; color: var(--soft); font-size: 0.92rem; }
