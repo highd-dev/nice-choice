@@ -21,6 +21,8 @@ Support URL cho App Store Connect, điền riêng cho từng ngôn ngữ:
 
 Mỗi trang chủ có hai nút tải, ở đầu và cuối trang, đều trỏ tới https://apps.apple.com/us/app/nice-choice-decide-for-us/id6851230227. Trước ngày app phát hành thì địa chỉ này báo không tìm thấy; hôm app lên, nhớ bấm thử.
 
+Nút đầu trang là huy hiệu chính thức của Apple (`images/badge-<mã>.svg`), lấy từ https://toolbox.marketingtools.apple.com. Theo [quy định của Apple](https://developer.apple.com/app-store/marketing/guidelines/): không sửa hình, cao ít nhất 40px, chừa trống quanh nó một phần tư chiều cao, mỗi trang chỉ một huy hiệu, không tự ghép logo Apple hay App Store vào nút khác, và có dòng ghi nhãn hiệu của Apple ở cuối trang. Vì vậy nút cuối trang chỉ có chữ.
+
 ## Sửa trang
 
 **Không đổi tên repo và tên các trang quyền riêng tư.** Dòng “Quyền riêng tư” trong app mở thẳng tới đó, và những bản đã phát hành thì không sửa lại được. Privacy Policy URL cho App Store Connect: https://highd-dev.github.io/nice-choice/privacy.html

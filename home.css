@@ -35,7 +35,10 @@ body { overflow-x: clip; }
 .get[href]:hover { filter: brightness(1.12); }
 .get:focus-visible { border-radius: 28px; }
 @media (max-width: 360px) { .get { padding: 0 1.1rem; font-size: 1rem; } }
-.do a:not(.get) { padding: 0.6rem 0; font-weight: 600; }
+/* Apple’s own artwork, used as it is: at least 40px high, with a quarter of its height free around it, and once on a page. */
+.badge { display: block; border-radius: 9px; }
+.badge img { display: block; width: auto; height: 56px; }
+.do a:not(.get, .badge) { padding: 0.6rem 0; font-weight: 600; }
 .runs { margin: 1.2rem 0 0; color: var(--soft); font-size: 0.95rem; }
 
 /* A phone, --w across */
@@ -100,6 +103,7 @@ body { overflow-x: clip; }
 .help p { margin: 0.5rem 0 0; }
 .help a { overflow-wrap: anywhere; }
 .home .foot { margin-top: 0; }
+.marks { margin: 0; padding-bottom: 2.4rem; color: var(--soft); font-size: 0.8rem; line-height: 1.5; }
 
 @media (min-width: 860px) {
   .first .wide { min-height: min(56rem, 100svh); }
