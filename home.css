@@ -6,6 +6,7 @@
 body { overflow-x: clip; }
 .wide { max-width: 68rem; margin: 0 auto; padding: 0 1.4rem; }
 .home h2 { margin: 0; font-size: clamp(1.9rem, 4.6vw, 3.1rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+.home h2 span { display: inline-block; }
 .home h2 + p { margin-top: 1.1rem; }
 .home:lang(ja) h2, .home:lang(ko) h2 { letter-spacing: 0; }
 .home:lang(ja) h2 { word-break: auto-phrase; }
@@ -81,6 +82,12 @@ body { overflow-x: clip; }
 .duo .glass { border-radius: 1.7rem; }
 .beside > .phone { margin: 0 auto; }
 
+/* A window on a Mac: no bar, for the sea reaches its upper edge and the three buttons lie on the water */
+
+.window { position: relative; }
+.window img { display: block; width: 100%; height: auto; border-radius: 0.8rem; box-shadow: 0 0 0 1px rgb(20 10 0 / 0.18), 0 24px 60px rgb(20 10 0 / 0.34), 0 6px 16px rgb(20 10 0 / 0.2); }
+.window::before { content: ""; position: absolute; top: 2.6%; left: 1.8%; width: 6.4%; aspect-ratio: 62 / 14; --dot: transparent 97%; background: radial-gradient(circle closest-side, #ff5f57 90%, var(--dot)) 0 0 / 22.6% 100% no-repeat, radial-gradient(circle closest-side, #febc2e 90%, var(--dot)) 50% 0 / 22.6% 100% no-repeat, radial-gradient(circle closest-side, #28c840 90%, var(--dot)) 100% 0 / 22.6% 100% no-repeat; }
+
 /* The evening comes */
 
 .fall { display: block; margin-top: 5rem; background: linear-gradient(var(--sand) 12%, #2f2a49 60%); }
@@ -114,6 +121,7 @@ body { overflow-x: clip; }
   .film .phone { --w: 19rem; }
   .beside { grid-template-columns: 1fr 1fr; gap: 5rem; padding-top: 9rem; }
   .beside.turned > :first-child { order: 2; }
+  .beside.desk { grid-template-columns: 1fr 1.35fr; gap: 4rem; }
   .how { padding-top: 7rem; }
   .how .steps { gap: 2.4rem; }
   .how .steps img { border-radius: 28px; }
