@@ -35,6 +35,7 @@ python3 -m http.server 4181
 
 - Thêm một ngôn ngữ: chép `index.html`, `support.html` và `privacy.html` thành `index-<mã>.html`, `support-<mã>.html` và `privacy-<mã>.html` rồi viết lại bằng thứ tiếng ấy, đổi `lang`, `canonical` và chuyển `aria-current="page"` sang dòng của ngôn ngữ mới. Sau đó thêm vào **mọi** trang cùng loại một dòng `hreflang` ở đầu trang và một dòng trong danh sách ngôn ngữ (`<details class="lang">`). Nút chọn ngôn ngữ giữ nguyên kích thước, danh sách dài thì tự cuộn.
 - Khi app thay đổi cách dùng dữ liệu (thêm thống kê, báo lỗi, mua trong app), sửa trang của mọi ngôn ngữ và ngày cập nhật **trước khi** phát hành bản đó, và sửa cả phần App Privacy trên App Store Connect.
+- Lọ cát, món duy nhất để mua trong app, có ở trang quyền riêng tư và trang hỗ trợ. Không ghi giá: mỗi nước một giá, và app đã hiện giá. Thêm bãi vào lọ thì sửa số ba và tên các bãi ở hai trang ấy. Câu về hoàn tiền ở trang hỗ trợ nêu tên gói mua đúng như trên App Store Connect: đổi tên ở đó thì sửa cả câu này.
 - `styles.css` dùng cho mọi trang, `home.css` và `home.js` chỉ cho trang chủ. Màu nằm trong các biến ở đầu `styles.css`; nửa dưới trang chủ (`.dusk`) luôn là màu buổi tối.
 - Bản iOS, iPadOS và macOS thấp nhất nằm ở dòng `class="runs"` của bốn trang chủ (hiện là iOS 26.2, iPadOS 26.2, macOS 26 trên chip Apple). App đổi mức thì sửa ở đó.
 - Tên nút và tên menu lấy nguyên văn từ app: `NiceChoice/Localizable.xcstrings`, và `NiceChoice/Mac/Mac.xcstrings` cho bản Mac. App đổi tên thì sửa cả trang hỗ trợ và trang quyền riêng tư.
